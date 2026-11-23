@@ -16,8 +16,10 @@ pipeline = [
     "pyproj>=3.6",
 ]
 dev = [
+    "geopandas>=1.2.0",
     "pytest>=8",
     "ruff>=0.6",
+    "shapely>=2.2.0",
 ]
 
 [tool.uv]

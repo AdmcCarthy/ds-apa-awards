@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -20,8 +20,10 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "geopandas" },
     { name = "pytest" },
     { name = "ruff" },
+    { name = "shapely" },
 ]
 pipeline = [
     { name = "geopandas" },
@@ -35,8 +37,10 @@ requires-dist = [{ name = "subscout", git = "https://github.com/AdmcCarthy/core-
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "geopandas", specifier = ">=1.2.0" },
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = ">=0.6" },
+    { name = "shapely", specifier = ">=2.2.0" },
 ]
 pipeline = [
     { name = "geopandas", specifier = ">=1.0" },
