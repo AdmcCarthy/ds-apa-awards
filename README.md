@@ -30,7 +30,7 @@ without a confidence level, and CI also fails on warnings (for example, a number
 
 ```bash
 uv sync
-uv run subscout build . --out _site
+uv run python -m subscout build . --out _site
 uv run python -m http.server -d _site      # open http://localhost:8000
 ```
 
