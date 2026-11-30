@@ -41,7 +41,7 @@ uv sync --group pipeline
 uv run python scripts/fetch_sodir.py      # Sodir FactMaps REST -> data/raw/*.geojson (~50 MB, git-ignored)
 uv run python scripts/build_data.py       # -> data/*.json (simplified, WGS84)
 uv run python scripts/build_partners.py   # -> data/partners.json (line-ups at award, all APA rounds 2003-2025)
-uv run pytest -q
+uv run python -m pytest -q
 ```
 
 ## Assumptions
